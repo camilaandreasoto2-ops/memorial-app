@@ -239,7 +239,7 @@ function PanelUsuario({
     manuel: {
       titulo: 'Manuel Soto Castro + Mariela Saez',
       hijos: [
-        'Jose Manuel → Agustin, Anais',
+        'Jose Manuel → Agustin, Aylin',
         'Javiera Soto + Felipe → Mateo',
         'Millaray Soto + Alexander → Darlin',
         'Saray Soto'
